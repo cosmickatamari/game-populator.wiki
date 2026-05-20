@@ -8,6 +8,6 @@
 5. Use the interactive menu to configure sources/settings, validate connectivity, and run copy workflows.
 
 
-### Optional startup flags
+## Optional startup flags
 - `-Help`: show built-in help and menu usage
 - `-Diag`: print startup diagnostics (useful when troubleshooting hangs or slow startup), only useful if creating a GitHub issue.
