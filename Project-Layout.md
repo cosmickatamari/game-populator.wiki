@@ -49,3 +49,30 @@ The script merges multiple source lists and name-definition lists:
 - Names (`*.json`) define system metadata by `Name` (matching source entries), including `ShortName`, optional `SubDir`, extensions, and flags such as optical/music behavior.
 - The `Name` field uses the default directory the appropriate console core references when loading a file.
 - Because the app merges by name, source entries should always match a valid name entry in the corresponding names JSON files.
+
+
+## Script Responsibilities (PS1 Files)
+
+### `game-populator.ps1`
+- Enforces PowerShell 7 requirement
+- Moves legacy config into `libraries\` when needed
+- Dot (.) sources helper/function libraries
+- Bootstraps missing config from templates
+- Loads settings and launches interactive runtime/menu paths
+
+### `libraries/helpers.ps1`
+- Console output and user prompt helpers
+- Help screen
+- 7-Zip discovery and execution wrappers
+- Copy, extract, merge, cleanup utilities
+- Region detection & organization helpers
+- SMB credential & session tracking and mapping helpers
+- File size and file count measurement and structured logging utilities
+
+### `libraries/game-populator-functions.ps1`
+- Imports and merges source & name config arrays
+- Manages source block enabling/disabling in .PSD1 files
+- Produces config and active source validation reports
+- Handles guided single-system and custom run interaction
+- Maintains run checkpoint and source verification cache logic
+- Prints the main menu and action routing support functions
